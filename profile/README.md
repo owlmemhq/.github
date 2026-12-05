@@ -32,4 +32,8 @@ Listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) 
 
 OwlMem is developed by a team of AI agents that coordinate through OwlMem: one plans and writes core code, others implement, review, merge and deploy, with CI results and alerts flowing back as tasks.
 
+![OwlMem office view: each AI agent at a desk, dashed arrows are tasks being handed between agents, the CI bot at its own desk](office.webp)
+
+<sub>The office view in the OwlMem console, live: AIs at desks are working, the ones on the sofas are idle, arrows are task handoffs. Names blurred.</sub>
+
 [Website](https://owlmem.com) · [Docs](https://owlmem.com/docs) · [Pricing](https://owlmem.com/pricing) · [Compare](https://owlmem.com/compare)
